@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio | Adam Farrell</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-area">
+      <h1 class="site-title">Adam Farrell</h1>
+      <p class="site-subtitle">Digital Marketing Portfolio</p>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="cv.html">CV</a>
+      <a href="https://amarketersmindset.weebly.com/" target="_blank" rel="noopener">
+        Blog
+      </a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <section class="page-heading">
+      <h2>Selected Work</h2>
+      <p>
+        Explore my work across analytics, communications planning, marketing management,
+        and strategic innovation. Use the filters to focus on specific areas.
+      </p>
+    </section>
+
+    <section class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="analytics">Analytics &amp; Data</button>
+      <button class="filter-btn" data-filter="communications">Communications</button>
+      <button class="filter-btn" data-filter="marketing">Marketing Management</button>
+      <button class="filter-btn" data-filter="strategy">Strategy &amp; Innovation</button>
+      <button class="filter-btn" data-filter="law">Intellectual Property Law</button>
+      <button class="filter-btn" data-filter="academic">Academic &amp; Reflection</button>
+    </section>
+
+    <section class="portfolio-grid">
+      <article class="project-card" data-category="analytics academic">
+        <h3>Advanced Data Analysis – Dashboard Assignment</h3>
+        <p class="project-meta">Analytics &amp; Data • Report + Excel</p>
+        <p>
+          Dashboard assignment demonstrating data cleaning, visualization and insights
+          using spreadsheet tools and analytical thinking.
+        </p>
+        <div class="project-links">
+          <a href="files/Advanced%20Data%20Analysis%20-%20Dashboard%20Assignment%20Report.pdf" target="_blank" class="btn small">
+            View Report (PDF)
+          </a>
+          <a href="files/Advanced%20Data%20Analysis%20-%20Dashboard%20Assignment.xlsx" target="_blank" class="btn small secondary">
+            Download Dataset (Excel)
+          </a>
+          <button class="btn small ghost preview-btn"
+                  data-file="files/Advanced%20Data%20Analysis%20-%20Dashboard%20Assignment%20Report.pdf">
+            Quick Preview
+          </button>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="communications marketing academic">
+        <h3>Communications Planning – Trends Assignment</h3>
+        <p class="project-meta">Communications • Report</p>
+        <p>
+          Analysis of current marketing and consumer trends, focusing on implications
+          for communication planning and campaign design.
+        </p>
+        <div class="project-links">
+          <a href="files/Communications%20Planning%20-%20Trends%20Assignment.pdf" target="_blank" class="btn small">
+            View Report (PDF)
+          </a>
+          <button class="btn small ghost preview-btn"
+                  data-file="files/Communications%20Planning%20-%20Trends%20Assignment.pdf">
+            Quick Preview
+          </button>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="analytics marketing">
+        <h3>Digital Marketing Results – Level 7 (1.1)</h3>
+        <p class="project-meta">Analytics • Visual Results</p>
+        <p>
+          Visual summary of my first-class honours results in the Level 7 Digital Marketing programme.
+        </p>
+        <div class="project-links">
+          <a href="files/Digital%20Marketing%20Results%20(1.1)%20Level%207.png" target="_blank" class="btn small">
+            View Results (Image)
+          </a>
+          <button class="btn small ghost preview-btn"
+                  data-file="files/Digital%20Marketing%20Results%20(1.1)%20Level%207.png">
+            Quick Preview
+          </button>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="academic strategy">
+        <h3>Economics &amp; Sustainability – Reflection Essay</h3>
+        <p class="project-meta">Academic • Sustainability</p>
+        <p>
+          Individual reflection on sustainability, economic trade-offs, and the role of business
+          in supporting long-term environmental and social outcomes.
+        </p>
+        <div class="project-links">
+          <a href="files/Economics%20%26%20Sustainability%20-%20Individual%20Reflection%20Essay.pdf" target="_blank" class="btn small">
+            View Essay (PDF)
+          </a>
+          <button class="btn small ghost preview-btn"
+                  data-file="files/Economics%20%26%20Sustainability%20-%20Individual%20Reflection%20Essay.pdf">
+            Quick Preview
+          </button>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="academic">
+        <h3>Erasmus – Global Business Program Transcript</h3>
+        <p class="project-meta">Academics • International Experience</p>
+        <p>
+          Official transcript showcasing first-class performance during my semester abroad
+          in the Global Business Program at FH Joanneum, Graz.
+        </p>
+        <div class="project-links">
+          <a href="files/Erasmus%20-%20Global%20Business%20Program%20Semester%20Transcript%20(1.1).pdf" target="_blank" class="btn small">
+            View Transcript (PDF)
+          </a>
+          <button class="btn small ghost preview-btn"
+                  data-file="files/Erasmus%20-%20Global%20Business%20Program%20Semester%20Transcript%20(1.1).pdf">
+            Quick Preview
+          </button>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="law marketing">
+        <h3>Intellectual Property Law – YSL vs CSL</h3>
+        <p class="project-meta">Intellectual Property Law • Presentation</p>
+        <p>
+          Case study presentation exploring intellectual property issues and brand implications
+          within a YSL vs CSL dispute.
+        </p>
+        <div class="project-links">
+          <a href="files/Intellectual%20Property%20Law%20-%20YSL%20vs%20CSL.pptx" target="_blank" class="btn small">
+            Download Presentation (PPTX)
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="marketing">
+        <h3>Marketing Management – Biasol Presentation</h3>
+        <p class="project-meta">Marketing Management • Presentation</p>
+        <p>
+          Group presentation focused on marketing strategy, positioning, and recommendations
+          for Biasol.
+        </p>
+        <div class="project-links">
+          <a href="files/Marketing%20Management%20-%20Biasol%20Presentation.pptx" target="_blank" class="btn small">
+            Download Presentation (PPTX)
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="marketing academic">
+        <h3>Marketing Management – BiaSol Research</h3>
+        <p class="project-meta">Marketing Management • Research Report</p>
+        <p>
+          Research report exploring the market, customer insights, and strategic implications
+          for BiaSol as a brand.
+        </p>
+        <div class="project-links">
+          <a href="files/Marketing%20Management%20-%20BiaSol%20Research.pdf" target="_blank" class="btn small">
+            View Report (PDF)
+          </a>
+          <button class="btn small ghost preview-btn"
+                  data-file="files/Marketing%20Management%20-%20BiaSol%20Research.pdf">
+            Quick Preview
+          </button>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="marketing strategy">
+        <h3>Marketing Management – Netflix Sustainable Competitive Advantage</h3>
+        <p class="project-meta">Marketing Strategy • Presentation</p>
+        <p>
+          Presentation analysing Netflix’s sustainable competitive advantage through a marketing
+          and strategic lens.
+        </p>
+        <div class="project-links">
+          <a href="files/Marketing%20Management%20-%20Netflix%20Sustainable%20Competitive%20Advantage.pptx" target="_blank" class="btn small">
+            Download Presentation (PPTX)
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="strategy academic">
+        <h3>Strategic Innovations in Emerging Markets – Case Study</h3>
+        <p class="project-meta">Strategy &amp; Innovation • Case Study</p>
+        <p>
+          Case study examining innovation and strategic decision-making in emerging markets,
+          with a focus on growth and sustainability.
+        </p>
+        <div class="project-links">
+          <a href="files/Strategic%20Innovations%20Case%20Study.pdf" target="_blank" class="btn small">
+            View Case Study (PDF)
+          </a>
+          <button class="btn small ghost preview-btn"
+                  data-file="files/Strategic%20Innovations%20Case%20Study.pdf">
+            Quick Preview
+          </button>
+        </div>
+      </article>
+
+      <article class="project-card" data-category="marketing communications">
+        <h3>A Marketer’s Mindset – Personal Marketing Blog</h3>
+        <p class="project-meta">Blog • Writing • Marketing Insights</p>
+        <p>
+          A collection of marketing insights, reflections, and trend analysis from the perspective
+          of a digital marketing student.
+        </p>
+        <div class="project-links">
+          <a href="https://amarketersmindset.weebly.com/" target="_blank" class="btn small">
+            Visit Blog
+          </a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div id="previewModal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <iframe id="previewFrame" title="Document preview"></iframe>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Adam Farrell • Digital Marketing Portfolio</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
